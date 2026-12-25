@@ -39,7 +39,7 @@ a{overflow-wrap:anywhere}
 <p>Dil ve ses gibi ayarların ile yarım kalan savaşın yedeklenmez.</p>
 
 <h2 id="siralama">Günün savaşı sıralaması (isteğe bağlı)</h2>
-<p>Sıralamaya yalnızca "Sıralamaya katıl" dersen katılırsın. Katılınca şunlar EcirSoft'un Google Firebase üzerindeki veritabanına kaydedilir:</p>
+<p>Sıralamaya yalnızca sıralama penceresinde "Kabul et ve katıl" dersen katılırsın. Katılınca şunlar EcirSoft'un Google Firebase üzerindeki veritabanına kaydedilir:</p>
 <ul>
 <li>Kullanıcı adın, profil resmin ve çerçeven</li>
 <li>Günün en iyi puanı, tur ve kullandığın hak sayısı, kayıt saati</li>
@@ -48,7 +48,8 @@ a{overflow-wrap:anywhere}
 </ul>
 <p>E-posta adresin, telefon numaran ya da Google hesabın istenmez. Adsız kimlik ve ona ait erişim anahtarı telefonunda da saklanır.</p>
 <p><strong>Herkesin görebildikleri:</strong> kullanıcı adın, profil resmin, çerçeven, puanın, tur ve hak sayın, kayıt saati ve adsız kimliğin. Hamlelerini diğer oyuncular göremez. Kullanıcı adına gerçek adını ya da iletişim bilgini yazmamanı öneririz.</p>
-<p>Katılmadan yalnızca tabloya bakarsan senin için hesap açılmaz, ama tablo Google'ın sunucusundan geldiği için IP adresin Google'a ulaşır.</p>
+<p><strong>Bir oyuncuyu bildirirsen:</strong> Yalnızca bildirdiğin oyuncunun adı ve adsız kimliği, savaşın günü ve bildirimin saati kaydedilir. Kimin bildirdiği kaydedilmez ve senin için hesap açılmaz. Bildirimleri diğer oyuncular göremez. Bunları uygunsuz adları kaldırmak için kullanırız. Gizlediğin oyuncuların listesi yalnızca telefonunda durur.</p>
+<p>Katılmadan yalnızca tabloya bakarsan ya da birini bildirirsen senin için hesap açılmaz, ama tablo Google'ın sunucusundan geldiği için IP adresin Google'a ulaşır.</p>
 
 <h2 id="gorus">Görüş bildirme (isteğe bağlı)</h2>
 <p>Profildeki "Görüş bildir" düğmesi tarayıcında bir Google Formlar sayfası açar. Kullanıcı adın, giriş yaptıysan Google Play oyuncu adın, telefonunun modeli, Android sürümün ve oyunun sürümü formda hazır yazılı gelir. Bu bilgiler sayfa açılırken Google'a iletilir. Göndermeden önce hepsini değiştirebilir ya da silebilirsin.</p>
@@ -73,8 +74,9 @@ a{overflow-wrap:anywhere}
 <h2 id="silme">Saklama ve silme</h2>
 <ul>
 <li>Telefondaki veriler sen silene kadar kalır. Oyunun verilerini Android ayarlarından temizleyerek ya da oyunu kaldırarak silebilirsin.</li>
-<li><strong>Sıralama verileri:</strong> Oyunda Günün savaşı &gt; Sıralama &gt; Sıralamadan ayrıl'ı seçince bütün günlere ait satırların, hamlelerin ve adsız hesabın silinir. Google, adsız hesabın verilerini yedeklerinden en geç 180 gün içinde kaldırır.</li>
-<li>Oyunu ayrılmadan kaldırırsan sıralama kayıtların kendiliğinden silinmez. Silinmesi için <a href="mailto:ecirsoft@gmail.com">ecirsoft@gmail.com</a> adresine kullanıcı adını ve sıralamaya katıldığın günü yaz.</li>
+<li><strong>Sıralama verileri:</strong> Oyunda Günün savaşı &gt; Sıralama &gt; Sıralamadan ayrıl'ı seçince bütün günlere ait satırların, hamlelerin, hakkındaki bildirimler ve adsız hesabın silinir. Google, adsız hesabın verilerini yedeklerinden en geç 180 gün içinde kaldırır.</li>
+<li>Sıralama satırları, hamleler ve bildirimler 30 gün saklanır, ardından silinir. Silme işlemi gecikebilir.</li>
+<li>Oyunu ayrılmadan kaldırırsan kayıtların bu süre dolunca silinir, içi boş adsız kimliğin ise kalır. Daha erken ya da tamamen silinmesi için <a href="mailto:ecirsoft@gmail.com">ecirsoft@gmail.com</a> adresine sunucudaki kimliğini yaz. Kimliğin, oyunu kaldırmadan önce "Sıralamadan ayrıl" penceresinde görünür. Bilmiyorsan kullanıcı adını, oynadığın günü ve puanını yaz.</li>
 <li><strong>Görüşlerin:</strong> Silinmesini istersen <a href="mailto:ecirsoft@gmail.com">ecirsoft@gmail.com</a> adresine formda yazan kullanıcı adını ve gönderdiğin günü yaz.</li>
 <li>Buluttaki oyun kaydın dahil Google Play Games verilerini Play Games profilinden ya da Google Hesabından silebilirsin.</li>
 <li>Reklam kimliğini Android ayarlarındaki reklam bölümünden sıfırlayabilir ya da silebilirsin.</li>
@@ -115,7 +117,7 @@ a{overflow-wrap:anywhere}
 <p>Settings such as language and sound, and unfinished battles, are not backed up.</p>
 
 <h2 id="leaderboard">Battle-of-the-day leaderboard (optional)</h2>
-<p>You take part only if you choose to join the leaderboard. When you join, the following is stored in EcirSoft's database on Google Firebase:</p>
+<p>You take part only if you choose "Agree and join" in the leaderboard window. When you join, the following is stored in EcirSoft's database on Google Firebase:</p>
 <ul>
 <li>Your username, profile picture and frame</li>
 <li>Your best score of the day, number of turns and attempts used, and the time of the entry</li>
@@ -124,7 +126,8 @@ a{overflow-wrap:anywhere}
 </ul>
 <p>We do not ask for your email address, phone number or Google Account. The anonymous ID and its access key are also stored on your phone.</p>
 <p><strong>Visible to everyone:</strong> your username, profile picture, frame, score, number of turns and attempts, the time of the entry and your anonymous ID. Other players cannot see your moves. We recommend not using your real name or contact details as your username.</p>
-<p>If you only view the leaderboard without joining, no account is created, but because it is loaded from Google's servers, your IP address reaches Google.</p>
+<p><strong>If you report a player:</strong> we store only the reported player's name and anonymous ID, the day of the battle and the time of the report. We do not record who sent the report, and no account is created for you. Other players cannot see reports. We use them to remove inappropriate names. The list of players you hide stays only on your phone.</p>
+<p>If you only view the leaderboard or report a player without joining, no account is created, but because it is loaded from Google's servers, your IP address reaches Google.</p>
 
 <h2 id="feedback">Feedback (optional)</h2>
 <p>The feedback button in your profile opens a Google Forms page in your browser. Your username, your Google Play player name if you are signed in, your phone model, Android version and game version are already filled in. This information is sent to Google when the page opens. You can change or delete all of it before you submit the form.</p>
@@ -149,8 +152,9 @@ a{overflow-wrap:anywhere}
 <h2 id="deletion">Retention and deletion</h2>
 <ul>
 <li>Data on your phone stays until you delete it, by clearing the game's data in Android settings or uninstalling the game.</li>
-<li><strong>Leaderboard data:</strong> choosing to leave the leaderboard in the game (Battle of the day &gt; Leaderboard) deletes your entries for all days, your moves and your anonymous account. Google removes the anonymous account data from its backups within 180 days.</li>
-<li>If you uninstall the game without leaving, your leaderboard entries are not deleted automatically. To have them deleted, email <a href="mailto:ecirsoft@gmail.com">ecirsoft@gmail.com</a> with your username and the day you joined.</li>
+<li><strong>Leaderboard data:</strong> choosing to leave the leaderboard in the game (Battle of the day &gt; Leaderboard) deletes your entries for all days, your moves, reports about you and your anonymous account. Google removes the anonymous account data from its backups within 180 days.</li>
+<li>Leaderboard entries, moves and reports are kept for 30 days and then deleted. Deletion may be delayed.</li>
+<li>If you uninstall the game without leaving, your entries are deleted when this period ends, but your empty anonymous ID remains. To have everything deleted, or deleted sooner, email <a href="mailto:ecirsoft@gmail.com">ecirsoft@gmail.com</a> with your server ID, shown in the "Leave the leaderboard" window before you uninstall. If you do not know it, send your username, the day you played and your score.</li>
 <li><strong>Feedback:</strong> to have it deleted, email <a href="mailto:ecirsoft@gmail.com">ecirsoft@gmail.com</a> with the username in the form and the day you sent it.</li>
 <li>You can delete Google Play Games data, including your cloud save, from your Play Games profile or your Google Account.</li>
 <li>You can reset or delete your advertising ID in the ads section of Android settings.</li>
