@@ -19,12 +19,14 @@ a{overflow-wrap:anywhere}
 
 <main>
 <h1>Son Sancak Gizlilik Politikası</h1>
-<p class="meta">Geliştirici: EcirSoft · Yürürlük tarihi: 27 Aralık 2026</p>
+<p class="meta">Geliştirici: EcirSoft · Yürürlük tarihi: 28 Aralık 2026</p>
 
 <p>Bu politika, EcirSoft tarafından geliştirilen Son Sancak (com.ecirsoft.sonsancak) Android oyununda hangi verilerin neden işlendiğini açıklar.</p>
 
 <h2>Telefonunda kalan veriler</h2>
-<p>Oyuna yazdığın kullanıcı adı, seçtiğin profil resmi, ayarların, puanların ve oyun ilerlemen telefonunda saklanır. Google Play Games ile giriş yapmazsan bunlar Google Play Games'e kaydedilmez. Sıralamaya katılmaz, ilerlemeni paylaşmayı kabul etmez, arkadaşlarınla oynamaz ve görüş göndermezsen bunlar EcirSoft'a gönderilmez. Oynamak için hesap açman gerekmez.</p>
+<p>Oyuna yazdığın kullanıcı adı, seçtiğin profil resmi, ayarların, puanların ve oyun ilerlemen telefonunda saklanır. Google Play Games ile giriş yapmazsan bunlar Google Play Games'e kaydedilmez. Sıralamaya katılmaz, ilerlemeni paylaşmayı kabul etmez, arkadaşlarınla oynamaz, arkadaş listesini kullanmaz ve görüş göndermezsen bunlar EcirSoft'a gönderilmez. Oynamak için hesap açman gerekmez.</p>
+
+<p>0.14.0 ve sonraki sürümlerde kazandığın ve harcadığın jetonların günlük kaydı ile aldığın harita, zemin, zar, çerçeve ve bayraklar da telefonunda saklanır. Google Play Games ile girişliysen ilerlemenle birlikte kendi Google hesabındaki kayda yedeklenir. Bunlar EcirSoft'un veritabanına gönderilmez. Jeton gerçek parayla satılmaz.</p>
 
 <h2>Google Play Games girişi (isteğe bağlı)</h2>
 <p>Google Play Games ile giriş yaparsan Google, oyuncu adını, profil resmini ve oyuncu kimliğini oyunla paylaşır. Bu bilgiler seni oyunda tanımak için kullanılır. Oyuncu kimliğin, ilerlemen yanlış hesaba yazılmasın diye telefonunda da saklanır. Google ayrıca hizmetini çalıştırmak ve iyileştirmek için kullanım ve hata bilgileri toplar. Giriş yapmadan da oynayabilirsin.</p>
@@ -65,6 +67,7 @@ a{overflow-wrap:anywhere}
 <li>Kullanıcı adın, profil resmin ve çerçeven</li>
 <li>Toplam puanın, bölüm yıldızların, oyun ve zafer sayın</li>
 <li>Oyunun sürümü ve son güncelleme saati</li>
+<li>0.14.0 ve sonraki sürümlerde çevrim içi durumun ve son görülme saatin</li>
 <li>Bizim sana gönderdiğimiz mesajlar ve ilerleme düzeltmeleri ile bunların telefonuna ulaşıp ulaşmadığı</li>
 <li>Firebase'in ürettiği rastgele, adsız bir kimlik</li>
 </ul>
@@ -81,6 +84,18 @@ a{overflow-wrap:anywhere}
 <li>Firebase'in ürettiği rastgele, adsız bir kimlik</li>
 </ul>
 <p>Bunları odadaki oyuncular ve oda kodunu bilen oyuncular görebilir. Özel mesajı ise oyunculardan yalnızca gönderdiğin kişi görebilir. Oda kodunu yalnızca birlikte oynamak istediğin kişilerle paylaş.</p>
+
+<h2 id="arkadas-listesi">Arkadaş listesi (isteğe bağlı)</h2>
+<p>0.14.0 ve sonraki sürümlerde arkadaş listesini ilk kez açtığında, oyun bittikten sonra birine istek gönderdiğinde ya da bir isteği kabul ettiğinde şunlar EcirSoft'un Google Firebase üzerindeki veritabanına kaydedilir:</p>
+<ul>
+<li>Sana özel arkadaş kodu</li>
+<li>Kullanıcı adın, profil resmin ve çerçeven</li>
+<li>Arkadaşların, gönderdiğin ve sana gelen istekler ile oda davetleri, saatleriyle</li>
+<li>Engellediğin oyuncuların adsız kimlikleri</li>
+<li>Çevrim içi durumun (kapalı, menüde, savaşta) ve son görülme saatin</li>
+<li>Firebase'in ürettiği rastgele, adsız bir kimlik</li>
+</ul>
+<p><strong>Kim görebilir:</strong> Çevrim içi durumunu ve son görülme saatini oyunculardan yalnızca arkadaşların görür. Ayarlar'dan görünmez olursan arkadaşların göremez. EcirSoft, yalnızca kendisinin girebildiği yönetim uygulamasında bu bilgiyi görünmezken de görür. Arkadaş kodunu bilen bir oyuncu sana istek gönderebilir. Engellediklerini diğer oyuncular göremez.</p>
 
 <h2 id="gorus">Görüş bildirme (isteğe bağlı)</h2>
 <p>Ayarlar'daki "Görüş bildir" penceresinden bize mesaj yazabilirsin. Yalnızca "Gönder"e basınca şunlar EcirSoft'un Google Firebase üzerindeki veritabanına kaydedilir:</p>
@@ -105,7 +120,7 @@ a{overflow-wrap:anywhere}
 <p>Oyun, telefonunun kesin konumunu, kişilerini, fotoğraflarını, kamerasını ya da mikrofonunu kullanmaz.</p>
 
 <h2>Verilerin paylaşıldığı taraflar</h2>
-<p>Yukarıdaki veriler Google'a ve AdMob aracılığıyla reklam gösteriminde yer alan Google iş ortaklarına iletilebilir. Sıralama, ilerleme paylaşımı, arkadaşlarla oynama ve görüş verilerini EcirSoft adına Google Firebase (Authentication, Firestore ve Realtime Database) barındırır. Sıralamada herkese açık olanları diğer oyuncular, oda bilgilerini odadakiler de görür. Puan kontrolü ve eski kayıtların silinmesi GitHub'ın sunucularında çalışan programımızla yapılır. Bu veriler reklam için kullanılmaz ve Türkiye dışında işlenir. Google, adsız hesap hizmetini ABD'deki sunucularda çalıştırır, kötüye kullanımı önlemek için IP adresini ve cihaz/tarayıcı bilgisini de işler. EcirSoft kişisel verilerini satmaz. Google'ın verileri nasıl kullandığını <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a> ve <a href="https://policies.google.com/technologies/partner-sites?hl=tr">iş ortağı siteleri ve uygulamaları sayfasından</a> okuyabilirsin.</p>
+<p>Yukarıdaki veriler Google'a ve AdMob aracılığıyla reklam gösteriminde yer alan Google iş ortaklarına iletilebilir. Sıralama, ilerleme paylaşımı, arkadaşlarla oynama, arkadaş listesi ve görüş verilerini EcirSoft adına Google Firebase (Authentication, Firestore ve Realtime Database) barındırır. Sıralamada herkese açık olanları diğer oyuncular, oda bilgilerini odadakiler de görür. Puan kontrolü ve eski kayıtların silinmesi GitHub'ın sunucularında çalışan programımızla yapılır. Bu veriler reklam için kullanılmaz ve Türkiye dışında işlenir. Google, adsız hesap hizmetini ABD'deki sunucularda çalıştırır, kötüye kullanımı önlemek için IP adresini ve cihaz/tarayıcı bilgisini de işler. EcirSoft kişisel verilerini satmaz. Google'ın verileri nasıl kullandığını <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a> ve <a href="https://policies.google.com/technologies/partner-sites?hl=tr">iş ortağı siteleri ve uygulamaları sayfasından</a> okuyabilirsin.</p>
 
 <h2>Güvenlik</h2>
 <p>Google'ın reklam, oyun ve Firebase hizmetleri, topladıkları verileri internet üzerinden şifreli olarak iletir. Telefonunda saklanan veriler oyunun kendi alanında tutulur.</p>
@@ -118,6 +133,7 @@ a{overflow-wrap:anywhere}
 <li>Oyunu bilgilerini silmeden kaldırırsan genel tablodaki satırın, puan özetin ve adsız kimliğin kendiliğinden silinmez. Silinmesi için <a href="mailto:ecirsoft@gmail.com">ecirsoft@gmail.com</a> adresine sunucudaki kimliğini yaz. Kimliğin, oyunu kaldırmadan önce "Sunucudaki bilgilerim" ve "Sıralamadan ayrıl" pencerelerinde görünür. Bilmiyorsan kullanıcı adını, oynadığın günü ve puanını yaz.</li>
 <li><strong>İlerleme paylaşımı:</strong> Ayarlar'da "İlerlememi EcirSoft'la paylaş" düğmesini kapatınca ilerleme özetin hemen silinir. Adsız kimliğin ve sana gönderilen mesajlar dahil hepsini silmek için "Sunucudaki bilgilerim" &gt; Sil'i seç. Silmezsen özetin sen silene kadar kalır.</li>
 <li><strong>Arkadaşlarla oynama:</strong> Oda, özel mesajlarla birlikte, oyun bittikten kısa süre sonra silinir. Yarım kalan ya da boş duran oda 24 saat hareketsiz kalınca silinir.</li>
+<li><strong>Arkadaş listesi:</strong> Bir arkadaşını sildiğinde kayıt iki taraftan da silinir. Ayarlar'da "Sunucudaki bilgilerim" &gt; Sil'i seçtiğinde kodun, arkadaşların, isteklerin ve çevrim içi bilgin de silinir. Bir yıl hiç görünmeyen oyuncunun arkadaş bilgileri kendiliğinden silinir.</li>
 <li><strong>Görüşlerin ve cevaplarımız:</strong> En çok 1 yıl saklanır, ardından silinir. Daha erken silinmesini istersen <a href="mailto:ecirsoft@gmail.com">ecirsoft@gmail.com</a> adresine görüşünde yazan kullanıcı adını ve gönderdiğin günü yaz.</li>
 <li>Buluttaki oyun kaydın dahil Google Play Games verilerini Play Games profilinden ya da Google Hesabından silebilirsin.</li>
 <li>Reklam kimliğini Android ayarlarındaki reklam bölümünden sıfırlayabilir ya da silebilirsin.</li>
@@ -138,12 +154,14 @@ a{overflow-wrap:anywhere}
 
 <section id="en" lang="en">
 <h1>Son Sancak Privacy Policy</h1>
-<p class="meta">Developer: EcirSoft · Effective date: 27 December 2026</p>
+<p class="meta">Developer: EcirSoft · Effective date: 28 December 2026</p>
 
 <p>This policy explains which data is processed, and why, in Son Sancak (com.ecirsoft.sonsancak), an Android game developed by EcirSoft. The game shows the title "Dice Conquest" when played in English.</p>
 
 <h2>Data that stays on your phone</h2>
-<p>The username you type, your chosen profile picture, settings, scores and game progress are stored on your phone. If you do not sign in with Google Play Games, they are not saved to Google Play Games. Unless you join the leaderboard, agree to share your progress, play with friends or send feedback, they are not sent to EcirSoft. You do not need an account to play.</p>
+<p>The username you type, your chosen profile picture, settings, scores and game progress are stored on your phone. If you do not sign in with Google Play Games, they are not saved to Google Play Games. Unless you join the leaderboard, agree to share your progress, play with friends, use the friends list or send feedback, they are not sent to EcirSoft. You do not need an account to play.</p>
+
+<p>In version 0.14.0 and later, the daily record of the tokens you earn and spend, and the maps, seas, dice, frames and flags you get, are also stored on your phone. If you are signed in with Google Play Games, they are backed up with your progress to the save in your own Google Account. They are not sent to EcirSoft's database. Tokens are not sold for real money.</p>
 
 <h2>Google Play Games sign-in (optional)</h2>
 <p>If you sign in with Google Play Games, Google shares your player name, profile picture and player ID with the game. These are used to recognise you in the game. Your player ID is also stored on your phone so that progress is not written to the wrong account. Google also collects usage and diagnostic data to run and improve its service. You can play without signing in.</p>
@@ -184,6 +202,7 @@ a{overflow-wrap:anywhere}
 <li>Your username, profile picture and frame</li>
 <li>Your total points, level stars and numbers of games and wins</li>
 <li>The game version and the time of the last update</li>
+<li>In version 0.14.0 and later, your online status and the time you were last seen</li>
 <li>Messages and progress corrections we send you, and whether they reached your phone</li>
 <li>A random, anonymous ID generated by Firebase</li>
 </ul>
@@ -200,6 +219,18 @@ a{overflow-wrap:anywhere}
 <li>A random, anonymous ID generated by Firebase</li>
 </ul>
 <p>Players in the room and players who know the room code can see this. Among players, a private message can be seen only by the person you sent it to. Share the room code only with people you want to play with.</p>
+
+<h2 id="friends-list">Friends list (optional)</h2>
+<p>In version 0.14.0 and later, when you first open the friends list, send someone a request after a game or accept a request, the following is stored in EcirSoft's database on Google Firebase:</p>
+<ul>
+<li>A friend code of your own</li>
+<li>Your username, profile picture and frame</li>
+<li>Your friends, the requests you send and receive, and room invitations, with their times</li>
+<li>The anonymous IDs of players you block</li>
+<li>Your online status (offline, in the menu, in battle) and the time you were last seen</li>
+<li>A random, anonymous ID generated by Firebase</li>
+</ul>
+<p><strong>Who can see it:</strong> among players, only your friends can see your online status and when you were last seen. If you turn on invisible mode in Settings, your friends cannot see it. EcirSoft can still see it, even while you are invisible, in an administration app that only it can sign in to. A player who knows your friend code can send you a request. Other players cannot see whom you have blocked.</p>
 
 <h2 id="feedback">Feedback (optional)</h2>
 <p>You can write to us from the "Send feedback" window in Settings. Only when you tap "Send", the following is stored in EcirSoft's database on Google Firebase:</p>
@@ -224,7 +255,7 @@ a{overflow-wrap:anywhere}
 <p>The game does not use your phone's precise location, contacts, photos, camera or microphone.</p>
 
 <h2>Who data is shared with</h2>
-<p>The data above may be sent to Google and, through AdMob, to Google partners involved in showing ads. Leaderboard, progress-sharing, play-with-friends and feedback data is hosted for EcirSoft by Google Firebase (Authentication, Firestore and Realtime Database). Other players can see the public part of the leaderboard, and people in your room can see the room data. Checking points and deleting old records is done by our program running on GitHub's servers. This data is not used for ads and is processed outside Türkiye. Google runs the anonymous account service on servers in the United States and also processes the IP address and device/browser information to prevent abuse. EcirSoft does not sell your personal data. See the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites?hl=en">how Google uses information from sites or apps that use its services</a>.</p>
+<p>The data above may be sent to Google and, through AdMob, to Google partners involved in showing ads. Leaderboard, progress-sharing, play-with-friends, friends-list and feedback data is hosted for EcirSoft by Google Firebase (Authentication, Firestore and Realtime Database). Other players can see the public part of the leaderboard, and people in your room can see the room data. Checking points and deleting old records is done by our program running on GitHub's servers. This data is not used for ads and is processed outside Türkiye. Google runs the anonymous account service on servers in the United States and also processes the IP address and device/browser information to prevent abuse. EcirSoft does not sell your personal data. See the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites?hl=en">how Google uses information from sites or apps that use its services</a>.</p>
 
 <h2>Security</h2>
 <p>Google's ad, game and Firebase services encrypt the data they collect while it is sent over the internet. Data stored on your phone is kept in the game's own storage area.</p>
@@ -237,6 +268,7 @@ a{overflow-wrap:anywhere}
 <li>If you uninstall the game without deleting your data, your entry in the all-time table, your points summary and your anonymous ID are not deleted automatically. To have them deleted, email <a href="mailto:ecirsoft@gmail.com">ecirsoft@gmail.com</a> with your server ID, shown in the "My data on the server" and "Leave the leaderboard" windows before you uninstall. If you do not know it, send your username, the day you played and your score.</li>
 <li><strong>Progress sharing:</strong> turning off "Share my progress with EcirSoft" in Settings deletes your progress summary immediately. To delete everything, including your anonymous ID and the messages sent to you, choose "My data on the server" &gt; Delete. Otherwise the summary stays until you delete it.</li>
 <li><strong>Playing with friends:</strong> the room, including private messages, is deleted shortly after the game ends. An unfinished or idle room is deleted after 24 hours without activity.</li>
+<li><strong>Friends list:</strong> when you remove a friend, the record is deleted on both sides. Choosing "My data on the server" &gt; Delete in Settings also deletes your code, friends, requests and online status. If a player is not seen for a year, their friends data is deleted automatically.</li>
 <li><strong>Feedback and our replies:</strong> kept for up to 1 year and then deleted. To have it deleted sooner, email <a href="mailto:ecirsoft@gmail.com">ecirsoft@gmail.com</a> with the username in your feedback and the day you sent it.</li>
 <li>You can delete Google Play Games data, including your cloud save, from your Play Games profile or your Google Account.</li>
 <li>You can reset or delete your advertising ID in the ads section of Android settings.</li>
