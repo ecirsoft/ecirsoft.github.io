@@ -1,7 +1,7 @@
 {
   "uygulama": {
-    "kod": 1,
-    "adres": ""
+    "kod": 5,
+    "adres": "https://play.google.com/store/apps/details?id=com.ecirsoft.testci"
   },
   "testTarihi": "2027-01-01",
   "oyunlar": [
