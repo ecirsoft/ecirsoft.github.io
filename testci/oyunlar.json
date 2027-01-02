@@ -1,53 +1,132 @@
 {
-  "uygulama": { "kod": 1, "adres": "" },
+  "uygulama": {
+    "kod": 1,
+    "adres": ""
+  },
+  "testTarihi": "2027-01-01",
   "oyunlar": [
-    { "paket": "com.ecirsoft.sonsancak", "ad": "Son Sancak", "oneriler": [
-      "Bir sefer bölümü oyna. Zorluğu sana göre nasıldı?",
-      "Bir oyunun ortasında çık, geri dön. Kaldığın yerden sürüyor mu?",
-      "Serbest oyunda farklı bir harita dene. Yazılar rahat okunuyor mu?",
-      "Çevrim içi bir odaya gir. Bekleme ve başlama anlaşılır mı?",
-      "Sıralamadaki Lig sekmesine bak. Ne kazandığın anlaşılıyor mu?" ] },
-    { "paket": "com.ecirsoft.ceyizsandigi", "ad": "Çeyiz Sandığı", "oneriler": [
-      "Üç bölüm oyna. Takıldığın bir yer oldu mu?",
-      "Odanın büyük mobilyasının rengini değiştir. Hangi renk kötü duruyor?",
-      "Çeyiz defterinden bir eşyanın hikâyesini oku. Yazı hatası var mı?",
-      "Müziği ve sesi kapat, oyundan çık, geri gel. Kapalı kaldılar mı?",
-      "Misafir gelince istediğini topla. Ne yapacağın anlaşıldı mı?" ] },
-    { "paket": "com.ecirsoft.gladyator", "ad": "Gladyatör Ocağı", "oneriler": [
-      "Bir dövüş yap. Neden kazandığın ya da kaybettiğin anlaşılıyor mu?",
-      "Takvimde yarının havasına bak, gladyatörünü ona göre seç.",
-      "Pazara gir, bir şey al. Fiyatlar sana göre nasıl?",
-      "Nasıl oynanır ekranından rehberi aç. Eksik kalan bir şey var mı?",
-      "Gladyatörünü çalıştır, sonra dinlendir. Karışık gelen bir düğme var mı?" ] },
-    { "paket": "com.ecirsoft.lokumcu", "ad": "Lokumcu Dükkânı", "oneriler": [
-      "Üç bölüm oyna. En zor gelen hangisiydi?",
-      "Dükkâna yeni bir eşya koy. Yerleştirmek kolay mıydı?",
-      "Bir müşterinin isteğini tamamla. Ne istediği açık mıydı?",
-      "Bölümün ortasında oyundan çık, geri dön. Kaldığın yerden sürüyor mu?",
-      "Mini oyunlardan birini dene: lokum kesme ya da kutu hazırlama." ] },
-    { "paket": "com.ecirsoft.kahvehane", "ad": "Laf Lafı Açar", "oneriler": [
-      "Bir el kelime oyunu oyna. Kabul edilmeyen ama doğru bir kelime buldun mu?",
-      "Bir el okey oyna. Taşları seçmek ve dizmek rahat mı?",
-      "Bilgisayara karşı tavla oyna. Hamleler anlaşılıyor mu?",
-      "Ana ekranda Sıralama'ya bak. Aradığını kolay buldun mu?",
-      "Bir çevrim içi masaya otur. Bekleme uzun sürdü mü?" ] },
-    { "paket": "com.ecirsoft.uyuyandev", "ad": "Uyuyan Dev", "oneriler": [
-      "Köye iki yeni bina kur. Nereye kurulabildiği belli oluyor mu?",
-      "Bir olayda iki yoldan birini seç. Sonucu beklediğin gibi miydi?",
-      "Dev uyurken rüyasına gir. Görevi anlamak kolay mıydı?",
-      "Ayarlardan görüntüyü Düşük ve Yüksek yap. Telefonun ısınıyor ya da takılıyor mu?",
-      "Köyünü süsle: fener, çiçek bahçesi ya da heykel koy." ] },
-    { "paket": "com.ecirsoft.karesinemasi", "ad": "Kare Sineması", "oneriler": [
-      "Bir filmin bütün karelerini çöz. Sonu hoşuna gitti mi?",
-      "Oyuncu seçmesinde iki kare çöz. Kadroya kim katıldı?",
-      "Bir bulmacada ipucu iste. İşine yaradı mı?",
-      "Sinemana bir yenilik al. Değişiklik belli oluyor mu?",
-      "Filmini bir arkadaşınla paylaşmayı dene. Düzgün gitti mi?" ] },
-    { "paket": "com.ecirsoft.lokma", "ad": "Lokma", "oneriler": [
-      "Harfler bölümünü oyna. Yanlış okunan bir harf duydun mu?",
-      "Renkler ya da meyveler bölümünü oyna. Resimler hemen tanınıyor mu?",
-      "Sayılar bölümünde Lokma ile birlikte say. Hız bir çocuk için uygun mu?",
-      "Evde 3-5 yaşında bir çocuk varsa birlikte oynayın. En çok neye güldü?",
-      "Anne baba bölümüne gir. Aradığını bulabildin mi?" ] }
+    {
+      "paket": "com.ecirsoft.sonsancak",
+      "ad": "Son Sancak",
+      "gorus": "son-sancak",
+      "test": {
+        "kisi": 12,
+        "gun": 5
+      },
+      "oneriler": [
+        "Bir sefer bölümü oyna. Zorluğu sana göre nasıldı?",
+        "Bir oyunun ortasında çık, geri dön. Kaldığın yerden sürüyor mu?",
+        "Serbest oyunda farklı bir harita dene. Yazılar rahat okunuyor mu?",
+        "Çevrim içi bir odaya gir. Bekleme ve başlama anlaşılır mı?",
+        "Sıralamadaki Lig sekmesine bak. Ne kazandığın anlaşılıyor mu?"
+      ]
+    },
+    {
+      "paket": "com.ecirsoft.ceyizsandigi",
+      "ad": "Çeyiz Sandığı",
+      "gorus": "ceyiz-sandigi",
+      "test": {
+        "kisi": 12,
+        "gun": 2
+      },
+      "oneriler": [
+        "Üç bölüm oyna. Takıldığın bir yer oldu mu?",
+        "Odanın büyük mobilyasının rengini değiştir. Hangi renk kötü duruyor?",
+        "Çeyiz defterinden bir eşyanın hikâyesini oku. Yazı hatası var mı?",
+        "Müziği ve sesi kapat, oyundan çık, geri gel. Kapalı kaldılar mı?",
+        "Misafir gelince istediğini topla. Ne yapacağın anlaşıldı mı?"
+      ]
+    },
+    {
+      "paket": "com.ecirsoft.gladyator",
+      "ad": "Gladyatör Ocağı",
+      "gorus": "gladyator",
+      "test": {
+        "kisi": 12,
+        "gun": 2
+      },
+      "oneriler": [
+        "Bir dövüş yap. Neden kazandığın ya da kaybettiğin anlaşılıyor mu?",
+        "Takvimde yarının havasına bak, gladyatörünü ona göre seç.",
+        "Pazara gir, bir şey al. Fiyatlar sana göre nasıl?",
+        "Nasıl oynanır ekranından rehberi aç. Eksik kalan bir şey var mı?",
+        "Gladyatörünü çalıştır, sonra dinlendir. Karışık gelen bir düğme var mı?"
+      ]
+    },
+    {
+      "paket": "com.ecirsoft.lokumcu",
+      "ad": "Lokumcu Dükkânı",
+      "gorus": "lokumcu",
+      "test": {
+        "kisi": 12,
+        "gun": 3
+      },
+      "oneriler": [
+        "Üç bölüm oyna. En zor gelen hangisiydi?",
+        "Dükkâna yeni bir eşya koy. Yerleştirmek kolay mıydı?",
+        "Bir müşterinin isteğini tamamla. Ne istediği açık mıydı?",
+        "Bölümün ortasında oyundan çık, geri dön. Kaldığın yerden sürüyor mu?",
+        "Mini oyunlardan birini dene: lokum kesme ya da kutu hazırlama."
+      ]
+    },
+    {
+      "paket": "com.ecirsoft.kahvehane",
+      "ad": "Laf Lafı Açar",
+      "gorus": "caylar",
+      "test": {
+        "kisi": 12,
+        "gun": 2
+      },
+      "oneriler": [
+        "Bir el kelime oyunu oyna. Kabul edilmeyen ama doğru bir kelime buldun mu?",
+        "Bir el okey oyna. Taşları seçmek ve dizmek rahat mı?",
+        "Bilgisayara karşı tavla oyna. Hamleler anlaşılıyor mu?",
+        "Ana ekranda Sıralama'ya bak. Aradığını kolay buldun mu?",
+        "Bir çevrim içi masaya otur. Bekleme uzun sürdü mü?"
+      ]
+    },
+    {
+      "paket": "com.ecirsoft.uyuyandev",
+      "ad": "Uyuyan Dev",
+      "gorus": "uyuyan-dev",
+      "test": {
+        "kisi": 5,
+        "gun": 0
+      },
+      "oneriler": [
+        "Köye iki yeni bina kur. Nereye kurulabildiği belli oluyor mu?",
+        "Bir olayda iki yoldan birini seç. Sonucu beklediğin gibi miydi?",
+        "Dev uyurken rüyasına gir. Görevi anlamak kolay mıydı?",
+        "Ayarlardan görüntüyü Düşük ve Yüksek yap. Telefonun ısınıyor ya da takılıyor mu?",
+        "Köyünü süsle: fener, çiçek bahçesi ya da heykel koy."
+      ]
+    },
+    {
+      "paket": "com.ecirsoft.karesinemasi",
+      "ad": "Kare Sineması",
+      "gorus": "kare-sinemasi",
+      "test": {
+        "kisi": 5,
+        "gun": 0
+      },
+      "oneriler": [
+        "Bir filmin bütün karelerini çöz. Sonu hoşuna gitti mi?",
+        "Oyuncu seçmesinde iki kare çöz. Kadroya kim katıldı?",
+        "Bir bulmacada ipucu iste. İşine yaradı mı?",
+        "Sinemana bir yenilik al. Değişiklik belli oluyor mu?",
+        "Filmini bir arkadaşınla paylaşmayı dene. Düzgün gitti mi?"
+      ]
+    },
+    {
+      "paket": "com.ecirsoft.lokma",
+      "ad": "Lokma",
+      "oneriler": [
+        "Harfler bölümünü oyna. Yanlış okunan bir harf duydun mu?",
+        "Renkler ya da meyveler bölümünü oyna. Resimler hemen tanınıyor mu?",
+        "Sayılar bölümünde Lokma ile birlikte say. Hız bir çocuk için uygun mu?",
+        "Evde 3-5 yaşında bir çocuk varsa birlikte oynayın. En çok neye güldü?",
+        "Anne baba bölümüne gir. Aradığını bulabildin mi?"
+      ]
+    }
   ]
 }
