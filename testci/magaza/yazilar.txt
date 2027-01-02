@@ -1,0 +1,26 @@
+UYGULAMA ADI
+EcirSoft Test Paneli
+
+KISA AÇIKLAMA
+EcirSoft oyunlarının testçileri için: sıradaki oyunu gör, dene, görüşünü yaz.
+
+TAM AÇIKLAMA
+EcirSoft Test Paneli, EcirSoft oyunlarını herkesten önce deneyen gönüllü testçiler içindir. Oyun değildir, testteki oyunları tek listede toplar.
+
+NE İŞE YARAR
+• Testteki bütün oyunları bir arada görürsün.
+• O gün girmediğin oyunda kırmızı nokta durur.
+• Oyun telefonunda yoksa seni teste katılma sayfasına götürür.
+• Her gün oyun başına denenecek küçük bir şey önerir.
+• Her oyunun testinin kaçıncı günde olduğunu gösterir.
+
+GÖRÜŞÜNÜ YAZ
+Oyundan dönünce gördüğün hatayı ya da önerini birkaç cümleyle yazabilirsin. Görüşün doğrudan oyunu geliştirenlere ulaşır, cevap gelirse uygulamada görürsün.
+
+HATIRLATMA
+İstersen akşam saatlerinde o gün girmediğin oyunları hatırlatır. Hatırlatmayı uygulamadan kapatabilirsin.
+
+BİLGİLERİN
+Kullanıcı adın, oyunlara ne zaman girdiğin, oyunların sürümü ve telefonunun modeli EcirSoft'a gönderilir. Uygulama bunu ilk açılışta söyler. Bilgilerini uygulamanın içinden silebilirsin. Reklam ve satın alma yoktur.
+
+Oyunlar her zaman senin dokunuşunla, tek tek açılır.
