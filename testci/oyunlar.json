@@ -3,7 +3,7 @@
     "kod": 5,
     "adres": "https://play.google.com/store/apps/details?id=com.ecirsoft.testci"
   },
-  "testTarihi": "2027-01-01",
+  "testTarihi": "2027-01-02",
   "oyunlar": [
     {
       "paket": "com.ecirsoft.sonsancak",
@@ -11,7 +11,7 @@
       "gorus": "son-sancak",
       "test": {
         "kisi": 12,
-        "gun": 5
+        "gun": 6
       },
       "oneriler": [
         "Bir sefer bölümü oyna. Zorluğu sana göre nasıldı?",
@@ -27,7 +27,7 @@
       "gorus": "ceyiz-sandigi",
       "test": {
         "kisi": 12,
-        "gun": 2
+        "gun": 3
       },
       "oneriler": [
         "Üç bölüm oyna. Takıldığın bir yer oldu mu?",
@@ -43,7 +43,7 @@
       "gorus": "gladyator",
       "test": {
         "kisi": 12,
-        "gun": 2
+        "gun": 3
       },
       "oneriler": [
         "Bir dövüş yap. Neden kazandığın ya da kaybettiğin anlaşılıyor mu?",
@@ -59,7 +59,7 @@
       "gorus": "lokumcu",
       "test": {
         "kisi": 12,
-        "gun": 3
+        "gun": 4
       },
       "oneriler": [
         "Üç bölüm oyna. En zor gelen hangisiydi?",
@@ -75,7 +75,7 @@
       "gorus": "caylar",
       "test": {
         "kisi": 12,
-        "gun": 2
+        "gun": 3
       },
       "oneriler": [
         "Bir el kelime oyunu oyna. Kabul edilmeyen ama doğru bir kelime buldun mu?",
@@ -90,7 +90,7 @@
       "ad": "Uyuyan Dev",
       "gorus": "uyuyan-dev",
       "test": {
-        "kisi": 5,
+        "kisi": 8,
         "gun": 0
       },
       "oneriler": [
@@ -106,7 +106,7 @@
       "ad": "Kare Sineması",
       "gorus": "kare-sinemasi",
       "test": {
-        "kisi": 5,
+        "kisi": 9,
         "gun": 0
       },
       "oneriler": [
@@ -126,7 +126,11 @@
         "Sayılar bölümünde Lokma ile birlikte say. Hız bir çocuk için uygun mu?",
         "Evde 3-5 yaşında bir çocuk varsa birlikte oynayın. En çok neye güldü?",
         "Anne baba bölümüne gir. Aradığını bulabildin mi?"
-      ]
+      ],
+      "test": {
+        "kisi": 5,
+        "gun": 0
+      }
     }
   ]
 }
